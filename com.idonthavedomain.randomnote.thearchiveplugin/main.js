@@ -1,4 +1,4 @@
-/* Link expander plugin for "The Archive" app
+/* Random note picker plugin for "The Archive" app
 
 License: CC-BY-4.0
 Author: JW
