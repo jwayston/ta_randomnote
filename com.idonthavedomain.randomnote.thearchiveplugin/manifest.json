@@ -1,0 +1,28 @@
+{
+  "appVersion" : "1.8.0",
+  "authors" : [
+    {
+      "name" : "JW"
+    }
+  ],
+  "dependencies" : [
+
+  ],
+  "description" : "Picks a random note from your archive and popups with a preview",
+  "identifier" : "com.idonthavedomain.randomnote",
+  "input" : {
+    "notes" : [
+      "all"
+    ],
+    "pasteboard" : false,
+    "text" : [
+
+    ]
+  },
+  "output" : {
+    "showPreview" : "buffer"
+  },
+  "releaseDate" : "2026-01-06",
+  "title" : "Random Note",
+  "version" : "0.0.1"
+}
