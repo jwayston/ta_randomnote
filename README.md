@@ -1,4 +1,4 @@
-# Random note picker
+# Random note picker plugin for [The Archive](https://zettelkasten.de/the-archive/)
 
 Pick a random note from your archive.
 
